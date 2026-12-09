@@ -16,7 +16,7 @@ const Bar = ({ stat, colors }) => {
 
             backgroundColor: colors[i].color,
           }}
-          class={"text-center text-xs flex flex-row gap-x-1 px-1 items-center justify-center"}
+          class={"text-center text-xs flex flex-row gap-x-1 px-1 items-center justify-center "}
         >
           <span style={{ color: colors[i].text_color }} class={"font-semibold"}>
             {stat.values[i]}

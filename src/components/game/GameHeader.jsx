@@ -208,9 +208,12 @@ const Penalties = ({ penalties }) => {
                 penalties.rows.map((pen, i) => (
                     <div class={"gap-[1px] grid md:grid-cols-[6fr_1fr_6fr] grid-cols-[3fr_1fr_3fr] "}>
 
+                    {
+                        pen.events.length ===1 && <div></div>
+                    }
 
                         {
-                            pen.events.map((event, j) => (
+                              pen.events.map((event, j) => (
                                 <div class={`${event.team === 1 ? "order-1 bg-gradient-to-l" : "order-3 bg-gradient-to-r"} bg-[#032E15]  flex flex-row items-center justify-center`}>
                                     {
                                         event.texts.length != 0 ?
@@ -231,8 +234,8 @@ const Penalties = ({ penalties }) => {
                             ))
                         }
 
-                        <div class={"order-2  text-center font-semibold text-xs bg-green-950"}>
-                            Pen {pen.time}
+                        <div title="Penal" class={"order-2  text-center font-semibold text-[11px] bg-green-950"}>
+                            Pen. {pen.time}
                         </div>
 
                     </div>

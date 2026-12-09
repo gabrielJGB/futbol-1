@@ -26,9 +26,18 @@ const Roster = ({team }) => {
                 }
             </div>
 
-            <div class={"flex flex-row items-center border-t-[1px] border-[#015A1C] bg-white font-semibold text-black text-sm p-1"}>DT:
+            <div class={"flex flex-row items-center border-t-[1px] border-[#015A1C] bg-white font-semibold text-black text-sm p-1"}>
+	{
+ team.staff.length >0 &&
+
+<>
+
+		DT:
                 <img src={`https://api.promiedos.com.ar/images/country/${team.staff[0].country_id}/1`} alt="Logo" className="h-5 w-5 mx-1" />
                 <div>{team.staff[0].name}</div>
+</>
+
+}
             </div>
 
             <div class={"bg-[#032E15] py-2 text-[#ffffff] text-xs text-center font-semibold shadow shadow-gray-800"}>SUPLENTES</div>

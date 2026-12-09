@@ -44,7 +44,7 @@ const Odds = ({ game }) => {
     };
 
     return (
-        <div class="w-full max-w-md mx-auto rounded-lg bg-b2/30 p-2 shadow shadow-zinc-950">
+        <div class="w-full  mx-auto rounded-lg bg-b2/30 p-2 shadow shadow-zinc-950">
             <Title text={"Pronóstico"}/>
 
             <div class="mt-2 space-y-2">

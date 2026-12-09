@@ -19,7 +19,7 @@ const DailyStats = ({ date }) => {
 
   return (
 
-    <div class="grid md:grid-cols-5 grid-cols-3 gap-1 ">
+    <div class="grid md:grid-cols-5 grid-cols-3 gap-[2px] ">
 
       <StatCard label="Partidos" value={stats.matches} />
       <StatCard label="Competiciones" value={stats.competitions} />
@@ -42,7 +42,7 @@ export default DailyStats
 
 
 const StatCard = ({ label, value }) => (
-  <div class="flex-1  text-center flex flex-col justify-center py-[2px] px-2  bg-green-900 gap-0  items-center  shadow text-gray-200 rounded">
+  <div class="flex-1  text-center flex flex-col justify-center py-[2px] px-2  bg-b2 gap-0  items-center text-gray-200 ">
     <div class="text-md font-bold">{value}</div>
     <div class="text-xs text-white w-max  px-2">{label}</div>
   </div>

@@ -156,7 +156,7 @@ const PlayerJersey = ({
     <div
       class={`
       flex flex-row items-center
-      ${substituted || (events && "cards" in events && events.cards.red) ? " brightness-60" : ""}
+      ${substituted || (events && "cards" in events && events.cards.red) ? " brightness-100" : ""}
       `}
     >
       {isStarter && events?.substitution?.has_substitution && (
@@ -251,7 +251,7 @@ const PlayerName = ({
     <div
       style={{ color: getPlayerNameColor(substituted, isStarter, events) }}
       class={`
-${substituted || (events && "cards" in events && events.cards.red) ? " brightness-80" : ""}
+${substituted || (events && "cards" in events && events.cards.red) ? "brightness-85" : ""}
         text-shadow-sm text-shadow-zinc-900 text-white text-center  ${isStarter ? "text-[14px] max-w-[77px]" : "text-[11px] max-w-[70px]"} mx-auto font-semibold  self-end font-mono`}
     >
       {playerShortName}{isCaptain ? "(C)" : ""}

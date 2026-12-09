@@ -1,4 +1,5 @@
 import React from 'react'
+import { darkMode } from '@/signals/common';
 import Title from './Title'
 
 const Positions = ({ game }) => {
@@ -11,14 +12,15 @@ const Positions = ({ game }) => {
 
             <Title text={standings.title}/>
 
-            <table class={" shadow shadow-gray-900 mt-2 bg-gray-500 w-full  border-separate border-spacing-[2px]"} >
+            <table class={` shadow shadow-gray-900 mt-2 ${darkMode.value ? "bg-slate-700 text-white" : "bg-gray-600 text-black"} w-full  border-separate border-spacing-[1px]`} >
+
                 <thead>
                     <tr class={"text-[14px]"}>
                         <th class={"bg-black text-white"}>#</th>
                         <th class={"bg-black text-white"}>Equipo</th>
                         {
                             standings.columns.map((col) => (
-                                <th class={"bg-black text-white"}>{col.display_name}</th>
+                                <th class={"bg-black "}>{col.display_name}</th>
                             ))
                         }
                     </tr>
@@ -27,10 +29,10 @@ const Positions = ({ game }) => {
                     {
                         standings.rows.map((row, i) => (
                             <tr class={"text-[15px]"} >
-                                <td class={"bg-gray-300 font-semibold text-center text-black px-1"}>
+                                <td class={` ${darkMode.value ? "bg-slate-800 text-white" : "bg-gray-300 text-black"}  font-semibold text-center px-1`}>
                                     {row.num}
                                 </td>
-                                <td class={"flex flex-row items-center gap-1 pl-1 bg-gray-300 text-black"}>
+                                <td class={`flex flex-row items-center gap-1 pl-1 ${darkMode.value ? "bg-slate-800 text-white" : "bg-gray-300 text-black"}  `}>
                                     <img
                                         src={`https://api.promiedos.com.ar/images/team/${row.entity.object.id}/1`}
                                         className="h-4 object-contain"
@@ -40,7 +42,7 @@ const Positions = ({ game }) => {
                                 </td>
                                 {
                                     row.values.map((item) => (
-                                        <td class={"bg-gray-300 text-black text-center"}>{item.value}</td>
+                                        <td class={`${darkMode.value ? "bg-slate-800 text-white" : "bg-gray-300 text-black"}  text-center`}>{item.value}</td>
                                     ))
                                 }
                             </tr>
