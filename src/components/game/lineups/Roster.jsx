@@ -57,7 +57,8 @@ const Roster = ({team }) => {
                     <div class={"bg-[#032E15] py-2 text-red-500 text-xs text-center font-semibold shadow shadow-gray-800"}>BAJAS</div>
 
                     {
-                        <div class={"flex flex-col divide-y-[2px] divide-[#024817] shadow shadow-gray-800"}>
+ <div class={`flex flex-col divide-y-[1px]  ${darkMode.value?"divide-[#052b11]":"divide-[#073f18]"} shadow shadow-gray-800`}>
+                        
                             {
                                 team.missing.length > 0 ?
                                     team.missing.map((player, j) => (

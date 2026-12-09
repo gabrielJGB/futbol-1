@@ -153,7 +153,7 @@ const RosterPlayer = ({ player, isBench, missingReason }) => {
 
                     <div class={"text-shadow-xs text-white text-shadow-black font-semibold font-mono"}>
 
-              {player.name.replace(player.player_short_name,player.player_short_name.toUpperCase())}
+              {player.name}
                     </div>
 
 
@@ -172,9 +172,13 @@ const RosterPlayer = ({ player, isBench, missingReason }) => {
 
                 </div>
 
-                <div class={"w-15 flex flex-row justify-between text-xs text-orange-300 pr-1"}>
-                    <div title="Altura" class={"cursor-help "}>{player.height ? player.height : ""}</div>
-                    <div title="Edad" class={"cursor-help "}>{player.age}</div>
+                <div class={"flex flex-row justify-between text-xs text-orange-300 pr-1"}>
+
+                    <div title="Altura" class={"cursor-help flex items-center"}>{player.height ? player.height : ""} {player.height &&<span class="md:inline hidden text-[9px] ml-[3px]
+">m</span>} </div>
+					<div class="mx-1">|</div>
+                    <div title="Edad" class={"cursor-help "}>{player.age} <span class="text-[9px] md:inline hidden">años</span></div>
+
                 </div>
 
             </div>
